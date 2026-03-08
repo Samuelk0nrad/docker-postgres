@@ -29,6 +29,6 @@ services:
 
 
 volumes:
-  postgres-data:
+  pgadmin-data:
   mast-data:
 
